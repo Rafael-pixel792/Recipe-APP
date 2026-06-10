@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+.header {
+  background: linear-gradient(90deg, #111, #333);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  color: white;
+  font-size: 36px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd000;
+}
+
+.active {
+  border-bottom: 3px solid #ffd000;
+}
+
+.container {
+  padding: 40px;
+}
+
+.container h2 {
+  margin-bottom: 15px;
+  font-size: 38px;
+}
+
+.container p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.home-button {
+  display: inline-block;
+  padding: 14px 22px;
+  background: #111;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.home-button:hover {
+  background: #ffd000;
+  color: black;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px;
+  font-size: 22px;
+}
+
+.card p {
+  margin: 0 15px 15px;
+}
+
+.card a {
+  display: inline-block;
+  margin: 0 15px 20px;
+  padding: 10px 15px;
+  background: #111;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.card a:hover {
+  background: #ffd000;
+  color: black;
+}
+
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+input {
+  padding: 12px;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
