@@ -1,7 +1,7 @@
 # Recipe App
 
 ## Aluno
-Rafaell Manoell
+Rafael Manoel
 
 ## API utilizada
 https://www.themealdb.com/api.php

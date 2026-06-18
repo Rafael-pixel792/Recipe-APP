@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom'
 
-function NotFound() {
+function NaoEncontrado() {
   return (
     <div className='container'>
       <h2>404 - Página não encontrada</h2>
 
-      <Link to='/'>Voltar</Link>
+      <Link to='/'>Voltar para o início</Link>
     </div>
   )
 }
 
-export default NotFound
+export default NaoEncontrado
